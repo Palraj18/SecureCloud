@@ -52,6 +52,9 @@ Describe how the changes were tested.
 - [ ] Relevant documentation has been updated.
 - [ ] Unnecessary files have been excluded.
 - [ ] Breaking changes have been documented.
+- [ ] For shared work, I checked the commit credits with my co-authors before merging.
+
+<!-- Check the Commits tab together. If squashing, verify the Co-authored-by lines in the final commit message before confirming the merge. -->
 
 ## Additional Notes
 
