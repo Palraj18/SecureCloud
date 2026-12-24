@@ -1,0 +1,86 @@
+name: Feature Request
+description: Suggest a new feature or improvement for SecureCloud
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve SecureCloud!
+        Share your ideas and suggestions below.
+
+  - type: input
+    id: feature-name
+    attributes:
+      label: Feature Name
+      placeholder: Example - Folder organization
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      options:
+        - Authentication
+        - File Management
+        - File Sharing
+        - Cloud Storage
+        - Security and Privacy
+        - Version History
+        - Admin Dashboard
+        - User Interface
+        - Performance
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Explain the problem this feature would solve.
+      placeholder: Describe the current limitation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how the feature should work.
+      placeholder: Explain your proposed functionality.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Describe any alternatives you have considered.
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      placeholder: How would this improve SecureCloud?
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Include relevant examples or mockups without sensitive data.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: I have searched for similar feature requests.
+          required: true
+        - label: I have provided sufficient information.
+          required: true
+        - label: I am willing to contribute to this feature.
+          required: false
