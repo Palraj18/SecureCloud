@@ -4,6 +4,21 @@ SecureCloud is an MCA Distributed Systems and Cloud Computing project that provi
 
 > **Implementation status:** This documentation reflects the repository inspected on 2026-11-03. It is not a claim of production deployment or independent cloud-security certification. See the detailed guides for known limitations and manual verification requirements.
 
+## Table of Contents
+
+- [Features](#features)
+- [Architecture](#architecture)
+- [Technology Stack](#technology-stack)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Run Locally](#run-locally)
+- [Health Check](#health-check)
+- [Test and Build](#test-and-build)
+- [API Overview](#api-overview)
+- [Security Notes](#security-notes)
+- [Project Structure](#project-structure)
+- [Documentation Set](#documentation-set)
+
 ## Features
 
 - Registration, login, logout, and persistent server-side sessions.
