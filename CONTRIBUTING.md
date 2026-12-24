@@ -24,6 +24,22 @@ git clone https://github.com/YOUR_USERNAME/SecureCloud.git
 cd SecureCloud
 ```
 
+After cloning, run `git remote -v`. If `upstream` is missing, add the original repository once.
+
+```bash
+git remote add upstream https://github.com/Palraj18/SecureCloud.git
+```
+
+Before starting a new contribution, commit or stash any local changes. Then update your local `main` branch.
+
+```bash
+git switch main
+git fetch upstream
+git merge --ff-only upstream/main
+```
+
+If Git cannot fast-forward, inspect the differences with `git log --oneline --left-right main...upstream/main` before continuing.
+
 ### 2. Install Dependencies
 
 Install backend dependencies.
