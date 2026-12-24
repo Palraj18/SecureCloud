@@ -18,6 +18,7 @@ SecureCloud is an MCA Distributed Systems and Cloud Computing project that provi
 - [Security Notes](#security-notes)
 - [Project Structure](#project-structure)
 - [Documentation Set](#documentation-set)
+- [Troubleshooting](#troubleshooting)
 
 ## Features
 
@@ -224,3 +225,24 @@ SecureCloud/
 ## Academic Details to Complete
 
 Replace the placeholders in the report cover, certificate, declaration, and acknowledgement with the student, institution, academic year, and guide details. Add only screenshots and manual test results actually captured by the project team.
+
+## Troubleshooting
+
+### Backend fails to start
+- Verify that all required environment variables are configured.
+- Check MongoDB Atlas connectivity.
+- Ensure port 3000 is available.
+
+### Frontend cannot connect to the backend
+- Confirm that the Express server is running.
+- Verify the Vite proxy configuration.
+- Check the browser console for network errors.
+
+### File upload fails
+- Verify Supabase Storage configuration.
+- Confirm that the private storage bucket exists.
+- Check the server logs for upload errors.
+
+### Dependencies are missing
+- Run `npm install` in the project root.
+- Run `npm install` inside the client directory.
