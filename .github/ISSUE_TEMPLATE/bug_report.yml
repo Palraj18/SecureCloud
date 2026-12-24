@@ -1,0 +1,100 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in SecureCloud
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve SecureCloud!
+        Please provide enough information to reproduce the issue.
+
+        For security vulnerabilities, follow our [Security Policy](https://github.com/Palraj18/SecureCloud/security/policy).
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - Authentication
+        - File Upload
+        - File Download
+        - File Preview
+        - File Sharing
+        - Version History
+        - Admin Dashboard
+        - User Interface
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Describe the problem clearly.
+      placeholder: What went wrong?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Log in to SecureCloud
+        2. Navigate to the dashboard
+        3. Perform the action
+        4. Observe the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      placeholder: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      placeholder: What actually happened?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Google Chrome
+        - Microsoft Edge
+        - Mozilla Firefox
+        - Safari
+        - Other
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating System
+      placeholder: Windows 11, Ubuntu 24.04, macOS
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Additional Information
+      description: Remove sensitive information before uploading.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: I have searched for similar existing issues.
+          required: true
+        - label: I have removed credentials and sensitive information.
+          required: true
